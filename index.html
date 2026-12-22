@@ -46,8 +46,8 @@
   <!-- HEADER GLOBAL -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40 relative overflow-hidden">
     <!-- Imagem de fundo da fachada da PGE-BA com overlay para legibilidade -->
-<img src="image_18cb69.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'" class="absolute inset-0 w-full h-full object-cover object-center opacity-45 pointer-events-none select-none" />
-   <div class="absolute inset-0 bg-gradient-to-r from-white/80 via-white/55 to-white/80 pointer-events-none"></div>
+    <img src="image_18cb69.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'" class="absolute inset-0 w-full h-full object-cover object-center opacity-[0.14] pointer-events-none select-none" />
+    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/95 pointer-events-none"></div>
 
     <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 py-3">
       <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
@@ -570,63 +570,49 @@
 
     function buildDefaultTasks() {
       const seed = [
-        // Semana 01 (21/12 a 27/12)
-        ['matfin', 'Juros Simples', 'Montante, juros, taxas proporcionais e equivalentes', 'Alta', 'Alta', 'Alta', 1, 'Segunda', '01:00h', 'Aula'],
-        ['port', 'Ortografia, Acentuação e Crase', 'Normas oficiais e emprego do sinal indicativo de crase', 'Alta', 'Alta', 'Alta', 1, 'Segunda', '01:00h', 'Leitura'],
-        ['dados', 'Gestão e Governança de Dados', 'Organização, tratamento e qualidade de dados', 'Média', 'Alta', 'Média', 1, 'Segunda', '01:00h', 'Aula'],
-        ['matfin', 'Juros Compostos', 'Montante, taxa efetiva, real, aparente e capitalização contínua', 'Alta', 'Alta', 'Alta', 1, 'Terça', '01:00h', 'Questões'],
-        ['dcon', 'Princípios e Direitos Fundamentais', 'Art. 5º e direitos sociais (CF/88)', 'Média', 'Alta', 'Alta', 1, 'Terça', '01:00h', 'Leitura'],
-        ['rlm', 'Lógica Proposicional', 'Conectivos, negações, equivalências e tabelas-verdade', 'Média', 'Alta', 'Média', 1, 'Terça', '01:00h', 'Questões'],
-        ['dciv', 'Obrigações, Pagamento e Compensação', 'Pessoas de direito público e privado; inadimplemento', 'Alta', 'Alta', 'Alta', 1, 'Quarta', '01:00h', 'Aula'],
-        ['port', 'Classes de Palavras e Pronomes', 'Flexão nominal/verbal, colocação pronominal', 'Alta', 'Alta', 'Alta', 1, 'Quarta', '01:00h', 'Questões'],
-        ['etnico', 'Igualdade e Racismo Estrutural', 'CF/88 (arts. 1º, 3º, 4º, 5º, 7º) e CE-BA Cap. XXIII', 'Média', 'Alta', 'Alta', 1, 'Quarta', '01:00h', 'Leitura'],
-        ['matfin', 'Descontos Simples e Compostos', 'Desconto racional e comercial', 'Alta', 'Alta', 'Alta', 1, 'Quinta', '01:00h', 'Questões'],
-        ['dadm', 'Atos Administrativos e Estatuto BA', 'Lei Estadual nº 6.677/1994 — direitos e deveres', 'Alta', 'Alta', 'Alta', 1, 'Quinta', '01:00h', 'Leitura'],
-        ['dtrib', 'Tributos e Espécies Tributárias', 'Impostos e contribuições previdenciárias', 'Média', 'Média', 'Alta', 1, 'Quinta', '01:00h', 'Aula'],
-        ['dciv', 'Lei Federal nº 14.905/2024', 'Atualização monetária, juros legais/moratórios e anatocismo', 'Alta', 'Alta', 'Alta', 1, 'Sexta', '01:00h', 'Leitura'],
-        ['dados', 'Planilhas Eletrônicas e Análise', 'Automação de cálculos, gráficos e valores atípicos', 'Alta', 'Alta', 'Média', 1, 'Sexta', '01:00h', 'Questões'],
-        ['rlm', 'Razões, Proporções e Porcentagem', 'Regra de três, divisão proporcional, acréscimos/descontos', 'Média', 'Alta', 'Média', 1, 'Sexta', '01:00h', 'Questões'],
-        ['etnico', 'Estatuto da Igualdade Racial', 'Lei 12.288/2010 e Lei Estadual nº 13.182/2014 (BA)', 'Média', 'Alta', 'Alta', 1, 'Sábado', '01:00h', 'Leitura'],
-        ['dcon', 'Precatórios e RPV (CF/88)', 'Regime constitucional de pagamento dos débitos da Fazenda', 'Alta', 'Alta', 'Alta', 1, 'Sábado', '01:00h', 'Questões'],
-        ['redacao', 'Estrutura Dissertativo-Argumentativa', 'Projeto de texto, recorte temático e progressão (FCC)', 'Alta', 'Alta', 'Alta', 1, 'Sábado', '01:00h', 'Aula'],
+        // Semana 01 (21/12 a 27/12) — 2 blocos de 1h30min por dia (Contraste Cognitivo)
+        ['matfin', 'Juros Simples', 'Montante, juros, taxas proporcionais e equivalentes', 'Alta', 'Alta', 'Alta', 1, 'Segunda', '01:30h', 'Aula'],
+        ['port', 'Ortografia, Acentuação e Crase', 'Normas oficiais e emprego do sinal indicativo de crase', 'Alta', 'Alta', 'Alta', 1, 'Segunda', '01:30h', 'Leitura'],
+        ['rlm', 'Lógica Proposicional', 'Conectivos, negações, equivalências e tabelas-verdade', 'Média', 'Alta', 'Média', 1, 'Terça', '01:30h', 'Questões'],
+        ['dcon', 'Princípios e Direitos Fundamentais', 'Art. 5º e direitos sociais (CF/88)', 'Média', 'Alta', 'Alta', 1, 'Terça', '01:30h', 'Leitura'],
+        ['dados', 'Gestão e Governança de Dados', 'Organização, tratamento e qualidade de dados', 'Média', 'Alta', 'Média', 1, 'Quarta', '01:30h', 'Aula'],
+        ['dciv', 'Obrigações, Pagamento e Compensação', 'Pessoas de direito público e privado; inadimplemento', 'Alta', 'Alta', 'Alta', 1, 'Quarta', '01:30h', 'Leitura'],
+        ['matfin', 'Juros Compostos', 'Montante, taxa efetiva, real, aparente e capitalização contínua', 'Alta', 'Alta', 'Alta', 1, 'Quinta', '01:30h', 'Questões'],
+        ['dadm', 'Atos Administrativos e Estatuto BA', 'Lei Estadual nº 6.677/1994 — direitos e deveres', 'Alta', 'Alta', 'Alta', 1, 'Quinta', '01:30h', 'Leitura'],
+        ['dtrib', 'Tributos e Espécies Tributárias', 'Impostos e contribuições previdenciárias', 'Média', 'Média', 'Alta', 1, 'Sexta', '01:30h', 'Aula'],
+        ['etnico', 'Igualdade e Racismo Estrutural', 'CF/88 (arts. 1º, 3º, 4º, 5º, 7º) e CE-BA Cap. XXIII', 'Média', 'Alta', 'Alta', 1, 'Sexta', '01:30h', 'Leitura'],
+        ['port', 'Classes de Palavras e Pronomes', 'Flexão nominal/verbal, colocação pronominal', 'Alta', 'Alta', 'Alta', 1, 'Sábado', '01:30h', 'Questões'],
+        ['redacao', 'Estrutura Dissertativo-Argumentativa', 'Projeto de texto, recorte temático e progressão (FCC)', 'Alta', 'Alta', 'Alta', 1, 'Sábado', '01:30h', 'Aula'],
         ['redacao', 'Simulado & Redação 01', 'Bateria FCC da semana + 1 redação (20–30 linhas)', 'Alta', 'Alta', 'Alta', 1, 'Domingo', '02:30h', 'Questões'],
 
-        // Semana 02 (28/12 a 03/01)
-        ['matfin', 'Sistemas de Amortização', 'Sistema Francês (Price), SAC e Sistema Misto', 'Alta', 'Alta', 'Alta', 2, 'Segunda', '01:00h', 'Questões'],
-        ['port', 'Pontuação e Coesão/Coerência', 'Mecanismos de referência e nexos de sentido', 'Alta', 'Alta', 'Alta', 2, 'Segunda', '01:00h', 'Questões'],
-        ['dadm', 'Previdência e Processo Adm. BA', 'Leis estaduais nº 11.357/2009 e nº 12.209/2011', 'Média', 'Média', 'Alta', 2, 'Segunda', '01:00h', 'Leitura'],
-        ['matfin', 'Fluxo de Caixa, VPL e TIR', 'Valor atual, valor futuro e séries de pagamentos', 'Alta', 'Alta', 'Alta', 2, 'Terça', '01:00h', 'Questões'],
-        ['dados', 'IA e Aprendizado de Máquina', 'Supervisionado vs. não supervisionado, regressão/classificação', 'Alta', 'Alta', 'Média', 2, 'Terça', '01:00h', 'Aula'],
-        ['dtrib', 'Imposto de Renda e RRA', 'Fato gerador, retenção na fonte e rendimentos acumulados', 'Alta', 'Alta', 'Alta', 2, 'Terça', '01:00h', 'Leitura'],
-        ['dciv', 'Prescrição e Decadência', 'Multa, cláusula penal e efeitos do não pagamento', 'Média', 'Alta', 'Alta', 2, 'Quarta', '01:00h', 'Questões'],
-        ['port', 'Concordância e Regência', 'Verbal/nominal e reescrita de frases (padrão FCC)', 'Alta', 'Alta', 'Alta', 2, 'Quarta', '01:00h', 'Questões'],
-        ['dcon', 'Administração Pública e Servidores', 'Remuneração, teto, subsídio e previdência na CF/88', 'Média', 'Alta', 'Alta', 2, 'Quarta', '01:00h', 'Leitura'],
-        ['matfin', 'Correção Monetária e Índices', 'Acumulação de índices, análise de custos e cenários', 'Alta', 'Alta', 'Alta', 2, 'Quinta', '01:00h', 'Aula'],
-        ['dadm', 'Licitações e Contratos', 'Lei 14.133/2021, Lei BA 14.634/2023 e reequilíbrio', 'Alta', 'Alta', 'Alta', 2, 'Quinta', '01:00h', 'Leitura'],
-        ['rlm', 'Noções de Estatística (CG)', 'Média, moda, mediana, amplitude e gráficos', 'Média', 'Alta', 'Média', 2, 'Quinta', '01:00h', 'Questões'],
-        ['matfin', 'Estatística Descritiva e Probabilidade', 'Distribuições binomial, normal, Poisson e qui-quadrado', 'Alta', 'Alta', 'Alta', 2, 'Sexta', '01:00h', 'Questões'],
-        ['dados', 'IA Generativa e Prompts', 'Aplicações a cálculos, governança, riscos e supervisão humana', 'Alta', 'Alta', 'Média', 2, 'Sexta', '01:00h', 'Leitura'],
-        ['etnico', 'Gênero, Cotas e Combate ao Assédio', 'Dec. BA 15.353/14, Maria da Penha, Leis 14.611 e 14.540', 'Média', 'Alta', 'Alta', 2, 'Sexta', '01:00h', 'Leitura'],
-        ['dadm', 'Lei Orgânica da PGE-BA', 'Lei Complementar estadual nº 59/2025', 'Alta', 'Alta', 'Alta', 2, 'Sábado', '01:00h', 'Leitura'],
-        ['dtrib', 'Contribuições Sociais e Taxa Selic', 'Juros, multas e atualização de créditos tributários', 'Alta', 'Alta', 'Alta', 2, 'Sábado', '01:00h', 'Questões'],
+        // Semana 02 (28/12 a 03/01) — 2 blocos de 1h30min por dia (Contraste Cognitivo)
+        ['matfin', 'Descontos Simples e Compostos', 'Desconto racional e comercial', 'Alta', 'Alta', 'Alta', 2, 'Segunda', '01:30h', 'Questões'],
+        ['port', 'Pontuação e Coesão/Coerência', 'Mecanismos de referência e nexos de sentido', 'Alta', 'Alta', 'Alta', 2, 'Segunda', '01:30h', 'Questões'],
+        ['dados', 'Planilhas Eletrônicas e Análise', 'Automação de cálculos, gráficos e valores atípicos', 'Alta', 'Alta', 'Média', 2, 'Terça', '01:30h', 'Questões'],
+        ['dciv', 'Lei Federal nº 14.905/2024', 'Atualização monetária, juros legais/moratórios e anatocismo', 'Alta', 'Alta', 'Alta', 2, 'Terça', '01:30h', 'Leitura'],
+        ['rlm', 'Razões, Proporções e Porcentagem', 'Regra de três, divisão proporcional, acréscimos/descontos', 'Média', 'Alta', 'Média', 2, 'Quarta', '01:30h', 'Questões'],
+        ['dcon', 'Precatórios e RPV (CF/88)', 'Regime constitucional de pagamento dos débitos da Fazenda', 'Alta', 'Alta', 'Alta', 2, 'Quarta', '01:30h', 'Leitura'],
+        ['matfin', 'Sistemas de Amortização', 'Sistema Francês (Price), SAC e Sistema Misto', 'Alta', 'Alta', 'Alta', 2, 'Quinta', '01:30h', 'Questões'],
+        ['dadm', 'Previdência e Processo Adm. BA', 'Leis estaduais nº 11.357/2009 e nº 12.209/2011', 'Média', 'Média', 'Alta', 2, 'Quinta', '01:30h', 'Leitura'],
+        ['dados', 'IA e Aprendizado de Máquina', 'Supervisionado vs. não supervisionado, regressão/classificação', 'Alta', 'Alta', 'Média', 2, 'Sexta', '01:30h', 'Aula'],
+        ['dtrib', 'Imposto de Renda e RRA', 'Fato gerador, retenção na fonte e rendimentos acumulados', 'Alta', 'Alta', 'Alta', 2, 'Sexta', '01:30h', 'Leitura'],
+        ['etnico', 'Estatuto da Igualdade Racial', 'Lei 12.288/2010 e Lei Estadual nº 13.182/2014 (BA)', 'Média', 'Alta', 'Alta', 2, 'Sábado', '01:30h', 'Leitura'],
+        ['port', 'Concordância e Regência', 'Verbal/nominal e reescrita de frases (padrão FCC)', 'Alta', 'Alta', 'Alta', 2, 'Sábado', '01:30h', 'Questões'],
         ['redacao', 'Simulado & Redação 02', 'Revisão de erros + redação avaliada nos critérios FCC', 'Alta', 'Alta', 'Alta', 2, 'Domingo', '02:30h', 'Questões'],
 
-        // Semana 03 (04/01 a 10/01)
-        ['matfin', 'Inferência Estatística', 'Amostragem, estimação de parâmetros e intervalos de confiança', 'Alta', 'Alta', 'Alta', 3, 'Segunda', '01:00h', 'Aula'],
-        ['port', 'Interpretação e Gêneros Textuais', 'Discurso direto/indireto e redação oficial', 'Alta', 'Alta', 'Alta', 3, 'Segunda', '01:00h', 'Questões'],
-        ['dcon', 'Constituição do Estado da Bahia', 'Finanças, orçamento público e PGE na CE-BA', 'Média', 'Média', 'Alta', 3, 'Segunda', '01:00h', 'Leitura'],
-        ['matfin', 'Testes de Hipóteses', 'Testes para médias e proporções', 'Alta', 'Média', 'Alta', 3, 'Terça', '01:00h', 'Questões'],
-        ['dados', 'Validação de Modelos e Segurança', 'Métricas de desempenho, proteção de dados e LGPD', 'Média', 'Alta', 'Média', 3, 'Terça', '01:00h', 'Leitura'],
-        ['etnico', 'Crimes de Racismo e Convenções', 'Lei 7.716/89 (alt. 14.532/23) e Convenções Internacionais', 'Média', 'Alta', 'Alta', 3, 'Terça', '01:00h', 'Leitura'],
-        ['matfin', 'Correlação, Regressão e Séries', 'Séries temporais e métodos de previsão', 'Alta', 'Média', 'Alta', 3, 'Quarta', '01:00h', 'Aula'],
-        ['rlm', 'Conjuntos, Frações e Problemas', 'Raciocínio sequencial, múltiplos e divisores', 'Média', 'Alta', 'Média', 3, 'Quarta', '01:00h', 'Questões'],
-        ['dciv', 'Revisão Lei 14.905 + Juros', 'Exercícios práticos de cálculo judicial cível', 'Alta', 'Alta', 'Alta', 3, 'Quarta', '01:00h', 'Questões'],
-        ['dcon', 'Finanças Públicas e Orçamento', 'Precatórios, juros e atualização dos débitos judiciais', 'Alta', 'Alta', 'Alta', 3, 'Quinta', '01:00h', 'Questões'],
-        ['port', 'Tempos e Modos Verbais / Vozes', 'Estrutura morfossintática, coordenação e subordinação', 'Alta', 'Alta', 'Alta', 3, 'Quinta', '01:00h', 'Questões'],
-        ['dtrib', 'Competências e Limitações', 'Sistema Tributário Nacional — revisão em questões', 'Média', 'Alta', 'Alta', 3, 'Quinta', '01:00h', 'Questões'],
-        ['redacao', 'Prática de Coesão e Vocabulário', 'Reescrita de parágrafos e conectivos estratégicos', 'Alta', 'Alta', 'Alta', 3, 'Sexta', '01:00h', 'Questões'],
-        ['dadm', 'Contratos: Reajuste e Repactuação', 'Equilíbrio econômico-financeiro na Lei 14.133/21', 'Alta', 'Alta', 'Alta', 3, 'Sexta', '01:00h', 'Questões'],
-        ['matfin', 'Bateria FCC de Mat. Financeira', 'Resolução cronometrada sem calculadora', 'Alta', 'Alta', 'Alta', 3, 'Sábado', '01:30h', 'Questões'],
+        // Semana 03 (04/01 a 10/01) — 2 blocos de 1h30min por dia (Contraste Cognitivo)
+        ['matfin', 'Fluxo de Caixa, VPL e TIR', 'Valor atual, valor futuro e séries de pagamentos', 'Alta', 'Alta', 'Alta', 3, 'Segunda', '01:30h', 'Questões'],
+        ['port', 'Interpretação e Gêneros Textuais', 'Discurso direto/indireto e redação oficial', 'Alta', 'Alta', 'Alta', 3, 'Segunda', '01:30h', 'Questões'],
+        ['rlm', 'Noções de Estatística (CG)', 'Média, moda, mediana, amplitude e gráficos', 'Média', 'Alta', 'Média', 3, 'Terça', '01:30h', 'Questões'],
+        ['dciv', 'Prescrição e Decadência', 'Multa, cláusula penal e efeitos do não pagamento', 'Média', 'Alta', 'Alta', 3, 'Terça', '01:30h', 'Leitura'],
+        ['dados', 'IA Generativa e Prompts', 'Aplicações a cálculos, governança, riscos e supervisão humana', 'Alta', 'Alta', 'Média', 3, 'Quarta', '01:30h', 'Leitura'],
+        ['dcon', 'Administração Pública e Servidores', 'Remuneração, teto, subsídio e previdência na CF/88', 'Média', 'Alta', 'Alta', 3, 'Quarta', '01:30h', 'Leitura'],
+        ['matfin', 'Correção Monetária e Índices', 'Acumulação de índices, análise de custos e cenários', 'Alta', 'Alta', 'Alta', 3, 'Quinta', '01:30h', 'Aula'],
+        ['dadm', 'Licitações e Contratos', 'Lei 14.133/2021, Lei BA 14.634/2023 e reequilíbrio', 'Alta', 'Alta', 'Alta', 3, 'Quinta', '01:30h', 'Leitura'],
+        ['matfin', 'Estatística Descritiva e Probabilidade', 'Distribuições binomial, normal, Poisson e qui-quadrado', 'Alta', 'Alta', 'Alta', 3, 'Sexta', '01:30h', 'Questões'],
+        ['dtrib', 'Contribuições Sociais e Taxa Selic', 'Juros, multas e atualização de créditos tributários', 'Alta', 'Alta', 'Alta', 3, 'Sexta', '01:30h', 'Questões'],
+        ['etnico', 'Gênero, Cotas e Combate ao Assédio', 'Dec. BA 15.353/14, Maria da Penha, Leis 14.611 e 14.540', 'Média', 'Alta', 'Alta', 3, 'Sábado', '01:30h', 'Leitura'],
+        ['dadm', 'Lei Orgânica da PGE-BA', 'Lei Complementar estadual nº 59/2025', 'Alta', 'Alta', 'Alta', 3, 'Sábado', '01:30h', 'Leitura'],
         ['redacao', 'Simulado & Redação 03', 'Simulado parcial FCC + 1 redação completa', 'Alta', 'Alta', 'Alta', 3, 'Domingo', '02:30h', 'Questões']
       ];
 
@@ -1020,8 +1006,8 @@
         if (totalMins > state.dailyLimitMinutes) {
           alerts.push(`<strong>${day}:</strong> ${formatMinutesToTime(totalMins)} planejadas (acima do limite de ${formatMinutesToTime(state.dailyLimitMinutes)}).`);
         }
-        if (day !== 'Domingo' && uniqueSubjs > 3) {
-          alerts.push(`<strong>${day}:</strong> ${uniqueSubjs} disciplinas no mesmo dia (recomendado até 3).`);
+        if (day !== 'Domingo' && uniqueSubjs > 2) {
+          alerts.push(`<strong>${day}:</strong> ${uniqueSubjs} disciplinas no mesmo dia (recomendado até 2 blocos de 1h30min).`);
         }
       });
       const alertBox = document.getElementById('plan-alerts');
